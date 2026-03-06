@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Santiago Luque Villanueva">
+
+    <title>Piedra, Papel, Tijera, Lagarto, Spock</title>
+
+    <link rel="icon" href="img/spock-hand-gesture.svg" type="image/svg+xml">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Roboto:wght@300;400;500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+    <header>
+        <h1 class="titulo-juego">PIEDRA · PAPEL · TIJERA · LAGARTO · SPOCK</h1>
+        <p class="subtitulo-juego">El juego definitivo</p>
+    </header>
+    <main>
+        <div class="paneles-arriba">
+            <section id="seleccion" class="panel-seleccion-jugada">
+                <h2>Elige tu jugada</h2>
+                <div class="contenedor-elecciones-juego">
+                    <button id="btn-piedra" class="boton-eleccion-jugada">
+                        <span class="icono-jugada">🪨</span>
+                        Piedra
+                    </button>
+
+                    <button id="btn-papel" class="boton-eleccion-jugada">
+                        <span class="icono-jugada">📄</span>
+                        Papel
+                    </button>
+
+                    <button id="btn-tijera" class="boton-eleccion-jugada">
+                        <span class="icono-jugada">✂️</span>
+                        Tijera
+                    </button>
+
+                    <button id="btn-lagarto" class="boton-eleccion-jugada">
+                        <span class="icono-jugada">🦎</span>
+                        Lagarto
+                    </button>
+
+                    <button id="btn-spock" class="boton-eleccion-jugada">
+                        <span class="icono-jugada">🖖</span>
+                        Spock
+                    </button>
+                </div>
+            </section>
+            <section id="batalla" class="panel-batalla">
+                <h2>Batalla</h2>
+                <div class="contenedor-jugadores">
+
+                    <div class="jugador">
+                        <div class="etiqueta-jugador">TÚ</div>
+                        <div id="display-usuario" class="mostrar-jugada">
+                            <span class="placeholder">?</span>
+                        </div>
+                    </div>
+
+                    <div class="vs-circle">VS</div>
+
+                    <div class="jugador">
+                        <div class="etiqueta-jugador">CPU</div>
+                        <div id="display-cpu" class="mostrar-jugada">
+                            <span class="placeholder">?</span>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+        </div>
+
+        <div class="paneles-abajo">
+            <section id="resultado" class="contenedor-resultado">
+                <h2>Estadísticas del juego</h2>
+                <div id="mensaje-batalla" class="mensaje-resultado">
+                </div>
+                <div class="estadisticas-juego">
+
+                    <div class="panel-estadistica">
+                        <span id="contador-victorias" class="valor-estadistica">0</span>
+                        <span class="etiqueta-estadistica">VICTORIAS</span>
+                    </div>
+
+                    <div class="panel-estadistica">
+                        <span id="contador-derrotas" class="valor-estadistica">0</span>
+                        <span class="etiqueta-estadistica">DERROTAS</span>
+                    </div>
+
+                    <div class="panel-estadistica">
+                        <span id="contador-empates" class="valor-estadistica">0</span>
+                        <span class="etiqueta-estadistica">EMPATES</span>
+                    </div>
+
+                </div>
+            </section>
+            <section class="contenedor-botones-opcional">
+                <button id="btn-reiniciar" class="boton-secundario">REINICIAR JUEGO</button>
+                <button id="btn-reglas" class="boton-secundario">MOSTRAR REGLAS</button>
+            </section>
+        </div>
+    </main>
+    <footer>
+        <p>Proyecto evaluación RA 03 - Lenguaje de marcas y sistemas de gestión de información</p>
+        <p><u>Proyecto realizado por</u>: 👉 Santiago Luque Villanueva 👈 (Declaro que no he usado IA en el proyecto)
+        </p>
+    </footer>
+    <script src="js/javascript.js"></script>
+</body>
+
+</html>
